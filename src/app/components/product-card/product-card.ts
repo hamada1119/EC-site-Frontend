@@ -1,7 +1,7 @@
 import { Component, Input, inject } from '@angular/core';
 import { Product } from '../../models/products.model';
 import { CommonModule } from '@angular/common';
-import { ProductService } from '../../services/product';
+import { ProductService } from '../../services/product/product';
 
 @Component({
   selector: 'app-product-card',

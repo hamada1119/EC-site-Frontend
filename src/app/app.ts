@@ -2,7 +2,7 @@ import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
 import { Product } from './models/products.model';
-import { ProductService } from './services/product';
+import { ProductService } from './services/product/product';
 import { Subscription } from 'rxjs';
 
 @Component({
