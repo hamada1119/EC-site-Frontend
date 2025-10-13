@@ -1,4 +1,3 @@
-// services/auth.service.ts
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
@@ -13,13 +12,13 @@ export class AuthService {
   constructor(private http: HttpClient) {}
 
   login(email: string, password: string): Observable<any> {
-    return this.http.post(`${this.apiUrl}/auth/login`, { 
+    return this.http.post(`${this.apiUrl}/auth/sign_in`, { 
       user: { email, password }  
     });
   }
   
   signup(email: string, password: string): Observable<any> {
-    return this.http.post(`${this.apiUrl}/auth/signup`, {
+    return this.http.post(`${this.apiUrl}/auth`, {
       user: { email, password }
     });
   }

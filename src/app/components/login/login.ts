@@ -1,12 +1,12 @@
 // components/login/login.ts
 import { Component, inject } from '@angular/core';
-import { Router } from '@angular/router';  
+import { Router,RouterLink } from '@angular/router';  
 import { FormsModule } from '@angular/forms';  
 import { AuthService } from '../../services/auth/auth'; 
 
 @Component({
   selector: 'app-login',
-  imports: [FormsModule],  
+  imports: [FormsModule, RouterLink],  
   templateUrl: './login.html',
   styleUrl: './login.css'
 })
